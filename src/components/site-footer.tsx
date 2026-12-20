@@ -28,7 +28,7 @@ export function SiteFooter() {
       <div className="relative mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20">
         <div className="flex flex-col gap-10 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <p className="text-[13px] tracking-[0.28em] text-zinc-200">LOTIS</p>
+            <p className="text-[13px] tracking-[0.28em] text-zinc-200">XELORA</p>
             <p className="font-heading mt-4 max-w-md text-3xl leading-tight text-zinc-50 sm:text-4xl">
               Software that ships. A register that still matches the file.
             </p>

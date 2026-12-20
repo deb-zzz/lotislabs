@@ -1,8 +1,8 @@
-# Lotis LinkedIn company page
+# Xelora LinkedIn company page
 
-Paste these fields while creating the page. Logo: `public/lotis-logo-light.png`. Cover: `public/lotis-cover.png`.
+Paste these fields while creating the page. Logo: `public/xelora-logo-light.png`. Cover: `public/xelora-cover.png`.
 
-**Name:** Lotis
+**Name:** Xelora
 
 **Tagline:**
 ```
@@ -24,11 +24,11 @@ Software Development, Custom Software, Web Applications, Blockchain Software, Sm
 
 **About:**
 ```
-Lotis is a software development company building production systems for the modern internet.
+Xelora is a software development company building production systems for the modern internet.
 
-We design and ship web products, APIs, and on-chain software. Teams use Lotis to get real systems into production: customer-facing apps, internal tools, protocol work, and the operational software businesses actually run.
+We design and ship web products, APIs, and on-chain software. Teams use Xelora to get real systems into production: customer-facing apps, internal tools, protocol work, and the operational software businesses actually run.
 
 Our flagship project is real-world asset tokenization, built to issue titled property, allocated gold and silver, and other legally backed lots as restricted on-chain units, and to keep every unit tied to the real file. It is the lead project. It is not the whole company.
 
-By combining software engineering with blockchain where the problem needs it, Lotis is delivering systems that hold up in production, from product software to digital-first ownership rails.
+By combining software engineering with blockchain where the problem needs it, Xelora is delivering systems that hold up in production, from product software to digital-first ownership rails.
 ```

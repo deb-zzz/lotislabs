@@ -81,7 +81,7 @@ export function HeroSlider() {
   }, [go, index]);
 
   return (
-    <section className="relative h-[100svh] min-h-[640px] overflow-hidden" aria-roledescription="carousel" aria-label="Lotis work">
+    <section className="relative h-[100svh] min-h-[640px] overflow-hidden" aria-roledescription="carousel" aria-label="Xelora work">
       {heroSlides.map((item, i) => (
         <div
           key={item.image}

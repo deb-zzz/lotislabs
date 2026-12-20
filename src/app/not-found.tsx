@@ -13,7 +13,7 @@ export default function NotFound() {
           href="/"
           className="mt-8 inline-flex h-12 items-center rounded-full bg-[#c4a05a] px-7 text-sm font-medium text-[#1a1408]"
         >
-          Back to Lotis
+          Back to Xelora
         </Link>
       </div>
     </div>

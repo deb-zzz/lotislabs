@@ -7,7 +7,7 @@ import { steps } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Approach",
-  description: "How Lotis builds software, including the flagship RWA project.",
+  description: "How Xelora builds software, including the flagship RWA project.",
 };
 
 export default function ApproachPage() {
@@ -19,7 +19,7 @@ export default function ApproachPage() {
         kicker="Approach"
         title="Software with a real file behind it."
       >
-        Lotis is a development company. We ship systems. On the RWA project, the chain is the
+        Xelora is a development company. We ship systems. On the RWA project, the chain is the
         transfer book. It does not replace the custodian or the recorder.
       </PageHero>
 

@@ -50,14 +50,14 @@ export function SiteHeader() {
         <div className="mx-auto flex h-[4.25rem] max-w-7xl items-center justify-between px-5 sm:px-8">
           <Link href="/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
             <Image
-              src="/lotis-logo.png"
-              alt="Lotis"
+              src="/xelora-logo.png"
+              alt="Xelora"
               width={36}
               height={36}
               className="size-9 rounded-sm object-cover"
               priority
             />
-            <span className="text-[13px] font-medium tracking-[0.28em] text-zinc-100">LOTIS</span>
+            <span className="text-[13px] font-medium tracking-[0.28em] text-zinc-100">XELORA</span>
           </Link>
 
           <nav className="hidden items-center gap-8 md:flex">

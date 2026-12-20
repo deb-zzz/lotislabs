@@ -8,7 +8,7 @@ import { locations } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Locations",
-  description: "Jurisdictions for the Lotis RWA project.",
+  description: "Jurisdictions for the Xelora RWA project.",
 };
 
 export default function LocationsPage() {
@@ -20,7 +20,7 @@ export default function LocationsPage() {
         kicker="RWA project"
         title="Browse by where the asset lives."
       >
-        These locations are for the flagship RWA project, not a claim that Lotis is a local escrow
+        These locations are for the flagship RWA project, not a claim that Xelora is a local escrow
         brand. Software is built remotely. The underlying file still has a jurisdiction.
       </PageHero>
 
@@ -50,7 +50,7 @@ export default function LocationsPage() {
               <h2 className="font-heading text-3xl text-zinc-50">We can still help</h2>
               <p className="mt-4 max-w-xl text-sm leading-7 text-zinc-400">
                 If the lot sits outside this list, send the jurisdiction and the file. If you need
-                product software with no RWA involved, that is still a Lotis project.
+                product software with no RWA involved, that is still a Xelora project.
               </p>
               <Link href="/contact" className="mt-6 inline-block text-sm text-[#c4a05a] hover:underline">
                 Start a project

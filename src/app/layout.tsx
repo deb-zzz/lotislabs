@@ -18,15 +18,15 @@ const instrument = Instrument_Serif({
 
 export const metadata: Metadata = {
   title: {
-    default: "Lotis",
-    template: "%s · Lotis",
+    default: "Xelora",
+    template: "%s · Xelora",
   },
   description:
-    "Lotis is a software development company. Flagship project: real-world asset tokenization for property, gold, and silver.",
+    "Xelora is a software development company. Flagship project: real-world asset tokenization for property, gold, and silver.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
-      { url: "/lotis-favicon.png", type: "image/png", sizes: "32x32" },
+      { url: "/xelora-favicon.png", type: "image/png", sizes: "32x32" },
     ],
     apple: [{ url: "/apple-icon.png", sizes: "180x180" }],
   },

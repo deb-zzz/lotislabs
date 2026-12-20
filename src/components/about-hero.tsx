@@ -47,7 +47,7 @@ export function AboutHero() {
           ))}
         </h1>
         <p className="mt-8 max-w-xl text-base leading-8 text-zinc-300 sm:text-lg">
-          Lotis is a software development company. A small bench of engineers on web products, APIs,
+          Xelora is a software development company. A small bench of engineers on web products, APIs,
           protocol software, and the flagship: real-world asset tokenization.
         </p>
       </div>

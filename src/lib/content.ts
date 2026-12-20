@@ -1,13 +1,13 @@
 export const company = {
-  name: "Lotis",
+  name: "Xelora",
   tagline: "A software development company. Flagship project: real-world asset tokenization.",
-  email: "hello@lotistoken.com",
-  careersEmail: "careers@lotistoken.com",
-  techEmail: "tech@lotistoken.com",
+  email: "hello@xeloratoken.com",
+  careersEmail: "careers@xeloratoken.com",
+  techEmail: "tech@xeloratoken.com",
   social: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/company/lotistoken" },
-    { label: "X", href: "https://x.com/lotistoken" },
-    { label: "Instagram", href: "https://www.instagram.com/lotistoken" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/company/xeloratoken" },
+    { label: "X", href: "https://x.com/xeloratoken" },
+    { label: "Instagram", href: "https://www.instagram.com/xeloratoken" },
   ],
 };
 
@@ -60,7 +60,7 @@ export const heroSlides = [
 export const careerHighlights = [
   {
     title: "Software company first",
-    body: "Lotis is a development shop. Client product work and the RWA register share the same bench.",
+    body: "Xelora is a development shop. Client product work and the RWA register share the same bench.",
   },
   {
     title: "Remote-friendly",
@@ -103,12 +103,12 @@ export const hiringSteps = [
   {
     n: "01",
     title: "Apply",
-    body: "Send a CV and a short note to careers@lotistoken.com. You hear back either way.",
+    body: "Send a CV and a short note to careers@xeloratoken.com. You hear back either way.",
   },
   {
     n: "02",
     title: "Intro call",
-    body: "A conversation about the role, how Lotis works, and the project you would join.",
+    body: "A conversation about the role, how Xelora works, and the project you would join.",
   },
   {
     n: "03",
@@ -132,7 +132,7 @@ export const openRoles: {
     title: "Senior Blockchain Developer",
     department: "Engineering",
     location: "Remote-friendly, New York listed",
-    href: "https://lotistoken.notion.site/Senior-Blockchain-Developer-3dc7049a82818070a7c3c3144d8a6087",
+    href: "https://xeloratoken.notion.site/Senior-Blockchain-Developer-3dc7049a82818070a7c3c3144d8a6087",
   },
 ];
 
@@ -146,7 +146,7 @@ export const services = [
     summary:
       "Web products, internal tools, and customer-facing apps. TypeScript, APIs, and the operational software companies actually run.",
     detail:
-      "Lotis is a software shop first. We design, build, and ship systems with clear ownership, tests, and a path to production. RWA work sits on this same bench.",
+      "Xelora is a software shop first. We design, build, and ship systems with clear ownership, tests, and a path to production. RWA work sits on this same bench.",
   },
   {
     slug: "protocol-engineering",
@@ -297,7 +297,7 @@ export const culturePillars = [
     title: "A culture of technical depth",
     image: "/media/culture-depth-engineer.png",
     alt: "An engineer working late at a dual-monitor desk",
-    body: "Lotis attracts people who like hard production problems. Product software, protocol work, and the RWA register share one bench. Curiosity, careful reviews, and the freedom to pick a better design over a faster one.",
+    body: "Xelora attracts people who like hard production problems. Product software, protocol work, and the RWA register share one bench. Curiosity, careful reviews, and the freedom to pick a better design over a faster one.",
   },
   {
     title: "Remote by design",

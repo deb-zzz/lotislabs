@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { DownloadUploadFlow } from "@/components/download-upload-flow";
 import { ImageCard } from "@/components/image-card";
 import { PageHero } from "@/components/page-hero";
 import { Reveal } from "@/components/reveal";
@@ -10,7 +11,7 @@ import { careerHighlights, careerWork, company, hiringSteps, openRoles } from "@
 export const metadata: Metadata = {
   title: "Careers",
   description:
-    "Careers at Lotis, a software development company. Flagship project: real-world asset tokenization.",
+    "Careers at Xelora, a software development company. Flagship project: real-world asset tokenization.",
 };
 
 export default function CareersPage() {
@@ -20,10 +21,10 @@ export default function CareersPage() {
         image="/media/careers-atelier.png"
         video="/media/clip-careers.mp4"
         kicker="Careers"
-        title="Engineers building production software at Lotis."
+        title="Engineers building production software at Xelora."
       >
         <p>
-          Lotis is a software development company. We ship products, APIs, and on-chain systems. Our
+          Xelora is a software development company. We ship products, APIs, and on-chain systems. Our
           flagship project is real-world asset tokenization.
         </p>
       </PageHero>
@@ -67,7 +68,7 @@ export default function CareersPage() {
         <Image src="/media/careers-why.png" alt="" fill sizes="100vw" className="object-cover opacity-40" />
         <div className="absolute inset-0 bg-[#07080A]/80" />
         <div className="relative mx-auto max-w-7xl px-5 py-20 sm:px-8">
-          <SectionKicker>Why Lotis</SectionKicker>
+          <SectionKicker>Why Xelora</SectionKicker>
           <div className="mt-10 grid gap-10 lg:grid-cols-3">
             <div>
               <h3 className="font-heading text-2xl text-zinc-50">A software organization</h3>
@@ -99,7 +100,7 @@ export default function CareersPage() {
           <SectionKicker>Open roles</SectionKicker>
           <h2 className="font-heading mt-4 text-4xl text-zinc-50 sm:text-5xl">Join the Collective</h2>
           <p className="mt-4 max-w-2xl text-sm leading-6 text-zinc-400">
-            Production software on the Lotis bench, including protocol work on the RWA register.
+            Production software on the Xelora bench, including protocol work on the RWA register.
           </p>
         </Reveal>
         {openRoles.length === 0 ? (
@@ -129,7 +130,7 @@ export default function CareersPage() {
                   <th className="px-6 py-4 font-medium">Department</th>
                   <th className="px-6 py-4 font-medium">Location</th>
                   <th className="px-6 py-4 font-medium">
-                    <span className="sr-only">View</span>
+                    <span className="sr-only">Apply and view</span>
                   </th>
                 </tr>
               </thead>
@@ -149,14 +150,17 @@ export default function CareersPage() {
                     <td className="px-6 py-5 text-sm text-zinc-400">{role.department}</td>
                     <td className="px-6 py-5 text-sm text-zinc-400">{role.location}</td>
                     <td className="px-6 py-5 text-right">
-                      <a
-                        href={role.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex h-10 items-center rounded-full bg-[#c4a05a] px-5 text-sm font-medium text-[#1a1408] hover:bg-[#d4b36a]"
-                      >
-                        View
-                      </a>
+                      <div className="flex items-center justify-end gap-3">
+                        <DownloadUploadFlow className="h-10 px-5" label="Apply" />
+                        <a
+                          href={role.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex h-10 items-center rounded-full bg-[#c4a05a] px-5 text-sm font-medium text-[#1a1408] hover:bg-[#d4b36a]"
+                        >
+                          View
+                        </a>
+                      </div>
                     </td>
                   </tr>
                 ))}
@@ -171,7 +175,7 @@ export default function CareersPage() {
           <SectionKicker>Hiring process</SectionKicker>
           <h2 className="font-heading mt-4 max-w-2xl text-4xl text-zinc-50">How it works</h2>
           <p className="mt-4 max-w-2xl text-sm leading-6 text-zinc-400">
-            If you apply for a role at Lotis, we keep the process short, written down, and
+            If you apply for a role at Xelora, we keep the process short, written down, and
             respectful. You hear from us at each stage.
           </p>
           <ol className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">

@@ -5,7 +5,7 @@ import { company } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Start a Lotis software project or talk about the RWA register.",
+  description: "Start a Xelora software project or talk about the RWA register.",
 };
 
 export default function ContactPage() {
