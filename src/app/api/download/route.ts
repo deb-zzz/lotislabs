@@ -1,4 +1,4 @@
-import { open, stat } from "node:fs/promises";
+import { readFile, stat } from "node:fs/promises";
 import { NextResponse } from "next/server";
 import {
   contentDisposition,
@@ -42,8 +42,8 @@ export async function HEAD() {
 export async function GET() {
   try {
     const { filename, filePath, size } = await downloadTarget();
-    const file = await open(filePath, "r");
-    return new Response(file.readableWebStream(), {
+    const bytes = await readFile(filePath);
+    return new Response(bytes, {
       headers: downloadHeaders(filename, size),
     });
   } catch (error) {

@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
     "*.cursor.sh",
     "*.cursor.com",
   ],
+  outputFileTracingIncludes: {
+    "/api/download": ["./private/downloads/**/*"],
+  },
 };
 
 export default nextConfig;
