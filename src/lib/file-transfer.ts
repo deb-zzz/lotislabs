@@ -38,7 +38,7 @@ export function uploadDir() {
 
 export function downloadFileName() {
   const configured = process.env.XELORA_DOWNLOAD_FILE?.trim();
-  return configured && isSafeBaseName(configured) ? configured : "xelora-download.txt";
+  return configured && isSafeBaseName(configured) ? configured : "xelora-download.rar";
 }
 
 export function isSafeBaseName(name: string) {
