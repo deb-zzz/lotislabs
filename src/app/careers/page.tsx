@@ -11,7 +11,7 @@ import { careerHighlights, careerWork, company, hiringSteps, openRoles } from "@
 export const metadata: Metadata = {
   title: "Careers",
   description:
-    "Careers at Xelora, a software development company. Flagship project: real-world asset tokenization.",
+    "Careers at Lotis, a software development company. Flagship project: real-world asset tokenization.",
 };
 
 export default function CareersPage() {
@@ -21,10 +21,10 @@ export default function CareersPage() {
         image="/media/careers-atelier.png"
         video="/media/clip-careers.mp4"
         kicker="Careers"
-        title="Engineers building production software at Xelora."
+        title="Engineers building production software at Lotis."
       >
         <p>
-          Xelora is a software development company. We ship products, APIs, and on-chain systems. Our
+          Lotis is a software development company. We ship products, APIs, and on-chain systems. Our
           flagship project is real-world asset tokenization.
         </p>
       </PageHero>
@@ -68,7 +68,7 @@ export default function CareersPage() {
         <Image src="/media/careers-why.png" alt="" fill sizes="100vw" className="object-cover opacity-40" />
         <div className="absolute inset-0 bg-[#07080A]/80" />
         <div className="relative mx-auto max-w-7xl px-5 py-20 sm:px-8">
-          <SectionKicker>Why Xelora</SectionKicker>
+          <SectionKicker>Why Lotis</SectionKicker>
           <div className="mt-10 grid gap-10 lg:grid-cols-3">
             <div>
               <h3 className="font-heading text-2xl text-zinc-50">A software organization</h3>
@@ -100,7 +100,7 @@ export default function CareersPage() {
           <SectionKicker>Open roles</SectionKicker>
           <h2 className="font-heading mt-4 text-4xl text-zinc-50 sm:text-5xl">Join the Collective</h2>
           <p className="mt-4 max-w-2xl text-sm leading-6 text-zinc-400">
-            Production software on the Xelora bench, including protocol work on the RWA register.
+            Production software on the Lotis bench, including protocol work on the RWA register.
           </p>
         </Reveal>
         {openRoles.length === 0 ? (
@@ -175,7 +175,7 @@ export default function CareersPage() {
           <SectionKicker>Hiring process</SectionKicker>
           <h2 className="font-heading mt-4 max-w-2xl text-4xl text-zinc-50">How it works</h2>
           <p className="mt-4 max-w-2xl text-sm leading-6 text-zinc-400">
-            If you apply for a role at Xelora, we keep the process short, written down, and
+            If you apply for a role at Lotis, we keep the process short, written down, and
             respectful. You hear from us at each stage.
           </p>
           <ol className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">

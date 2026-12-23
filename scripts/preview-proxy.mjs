@@ -71,7 +71,7 @@ const server = http.createServer((req, res) => {
   upstream.on("error", (err) => {
     console.error("preview-proxy upstream error:", err.message);
     if (!res.headersSent) {
-      writePlain(res, 502, "Xelora preview proxy could not reach Next.js.");
+      writePlain(res, 502, "Lotis preview proxy could not reach Next.js.");
     } else {
       res.end();
     }

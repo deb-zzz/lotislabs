@@ -10,7 +10,7 @@ import { aboutTracks } from "@/lib/content";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Xelora is a software development company. Flagship project: real-world asset tokenization.",
+    "Lotis is a software development company. Flagship project: real-world asset tokenization.",
 };
 
 const ticker = [
@@ -38,7 +38,7 @@ export default function AboutPage() {
         </Reveal>
         <Reveal delay={0.08} className="space-y-5 text-base leading-8 text-zinc-400">
           <p>
-            Xelora is a software development company. We write client products, internal tools,
+            Lotis is a software development company. We write client products, internal tools,
             protocol software, and holder books. Headquarters is listed in New York, United States.
             The work is remote-friendly.
           </p>

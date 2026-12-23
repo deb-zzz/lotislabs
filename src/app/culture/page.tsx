@@ -11,7 +11,7 @@ import { cultureBench, culturePillars, cultureValues } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Culture",
   description:
-    "How Xelora works. A software development company. Flagship project: real-world asset tokenization.",
+    "How Lotis works. A software development company. Flagship project: real-world asset tokenization.",
 };
 
 export default function CulturePage() {
@@ -22,7 +22,7 @@ export default function CulturePage() {
         kicker="Culture"
         title="Engineers building production software."
       >
-        Xelora is home to a small bench of engineers on web products, APIs, protocol software, and
+        Lotis is home to a small bench of engineers on web products, APIs, protocol software, and
         the RWA register. We are a software company. Tokenization is the flagship project, not the
         whole firm.
       </PageHero>
@@ -83,7 +83,7 @@ export default function CulturePage() {
                 />
               </div>
               <div className="flex flex-col justify-center bg-[#0c0d10] p-8 sm:p-12">
-                <SectionKicker>Life at Xelora</SectionKicker>
+                <SectionKicker>Life at Lotis</SectionKicker>
                 <h2 className="font-heading mt-4 text-3xl text-zinc-50 sm:text-4xl">{pillar.title}</h2>
                 <p className="mt-5 max-w-xl text-base leading-8 text-zinc-400">{pillar.body}</p>
               </div>
@@ -125,7 +125,7 @@ export default function CulturePage() {
               Built around hard problems, not a perk list.
             </h2>
             <p className="mt-6 max-w-3xl text-base leading-8 text-zinc-400">
-              Xelora is built around production systems. Client software and the RWA register need
+              Lotis is built around production systems. Client software and the RWA register need
               the same standard: ownership, tests, and a path that still works next year. The
               problems are open-ended. Progress comes from people who take the file seriously and
               shape the software around it.

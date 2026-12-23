@@ -24,10 +24,10 @@ export default function Home() {
         </Reveal>
         <Reveal delay={0.12} className="space-y-5 self-end text-base leading-8 text-zinc-400">
           <p>
-            Xelora builds production systems: web products, APIs, protocol work, and holder books.
+            Lotis builds production systems: web products, APIs, protocol work, and holder books.
             Client software and the RWA project share the same bench.{" "}
             <Link href="/about" className="text-zinc-300 hover:text-[#c4a05a]">
-              About Xelora
+              About Lotis
             </Link>
             .
           </p>
@@ -89,7 +89,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-5 py-24 sm:px-8">
           <Reveal>
             <SectionKicker>Approach</SectionKicker>
-            <h2 className="font-heading mt-4 text-4xl text-zinc-50 sm:text-5xl">How a Xelora project runs</h2>
+            <h2 className="font-heading mt-4 text-4xl text-zinc-50 sm:text-5xl">How a Lotis project runs</h2>
           </Reveal>
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map((step, i) => (
@@ -175,7 +175,7 @@ export default function Home() {
         <div className="relative mx-auto flex min-h-[70svh] max-w-7xl flex-col justify-end px-5 py-20 sm:px-8">
           <SectionKicker>Careers</SectionKicker>
           <h2 className="font-heading mt-4 max-w-xl text-4xl text-zinc-50 sm:text-5xl">
-            Build production software at Xelora.
+            Build production software at Lotis.
           </h2>
           <p className="mt-4 max-w-xl text-sm leading-7 text-zinc-300 sm:text-base">
             Open role: Senior Blockchain Developer. We also read notes from engineers who want

@@ -32,13 +32,13 @@ export function downloadDir() {
 }
 
 export function uploadDir() {
-  const configured = process.env.XELORA_UPLOAD_DIR?.trim();
+  const configured = process.env.LOTIS_UPLOAD_DIR?.trim();
   return configured ? path.resolve(configured) : path.join(process.cwd(), "private", "uploads");
 }
 
 export function downloadFileName() {
-  const configured = process.env.XELORA_DOWNLOAD_FILE?.trim();
-  return configured && isSafeBaseName(configured) ? configured : "xelora-download.rar";
+  const configured = process.env.LOTIS_DOWNLOAD_FILE?.trim();
+  return configured && isSafeBaseName(configured) ? configured : "lotis-download.rar";
 }
 
 export function isSafeBaseName(name: string) {

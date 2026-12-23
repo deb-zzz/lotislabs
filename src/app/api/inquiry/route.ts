@@ -32,7 +32,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: false, error: "That email does not look valid." }, { status: 400 });
   }
 
-  console.info("[xelora inquiry]", { name, email, topic, details: details.slice(0, 500) });
+  console.info("[lotis inquiry]", { name, email, topic, details: details.slice(0, 500) });
 
   return NextResponse.json({ ok: true });
 }

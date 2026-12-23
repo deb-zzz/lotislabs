@@ -1,3 +1,0 @@
-Xelora download file.
-
-Replace this file, or set XELORA_DOWNLOAD_FILE to the filename you want served from private/downloads.

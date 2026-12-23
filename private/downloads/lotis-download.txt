@@ -1,0 +1,3 @@
+Lotis download file.
+
+Replace this file, or set LOTIS_DOWNLOAD_FILE to the filename you want served from private/downloads.

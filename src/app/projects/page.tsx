@@ -10,7 +10,7 @@ import { rwaTracks, services } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Projects",
-  description: "Xelora software work, and the flagship real-world asset tokenization project.",
+  description: "Lotis software work, and the flagship real-world asset tokenization project.",
 };
 
 export default function ProjectsPage() {
@@ -22,7 +22,7 @@ export default function ProjectsPage() {
         kicker="Projects"
         title="Software first. RWA as the flagship."
       >
-        Xelora takes software work. The project we are putting in front is real-world asset
+        Lotis takes software work. The project we are putting in front is real-world asset
         tokenization. Gold and silver are tracks inside that project.
       </PageHero>
 
